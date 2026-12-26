@@ -14,5 +14,5 @@ It supports adding, listing, completing, and deleting tasks, and stores tasks in
 
 1. Clone the repo:
 ```bash
-git clone https://github.com/<your-username>/task-manager-cli.git
-cd task-manager-cli
+git clone https://github.com/Ms-inquisitive26/Task_manager_CLI.git
+cd Task_manager_CLI
